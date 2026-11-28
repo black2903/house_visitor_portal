@@ -117,14 +117,17 @@ For XAMPP, use:
 
 `C:\xampp\htdocs\house_visitor_portal`
 
+
 ### Step 2: Configure the Database
 
 1. Start Apache and MySQL in XAMPP.
 2. Open phpMyAdmin at `http://localhost/phpmyadmin`.
 3. Import `database.sql` using the Import option, or run the SQL file through a MySQL client.
-4. Configure the database connection in `config.php` or the supported local `.env` file.
+4. The SQL file creates the `student` database and its required tables. It does not create a MySQL user.
+5. Create or select a MySQL user with the necessary permissions for the `student` database.
+6. Configure the database connection in `config.php` or the supported local `.env` file. Set `DB_HOST`, `DB_PORT`, `DB_NAME`, `DB_USER`, and `DB_PASS` to match your MySQL setup.
 
-The included SQL setup uses the development database name, username, and password `student`. These defaults are intended for local development only.
+**Important:** The database username and password must be configured separately. Use strong credentials on a production server and never commit your actual `.env` file to GitHub.
 
 ### Step 3: Configure Uploads
 

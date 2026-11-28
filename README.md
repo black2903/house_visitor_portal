@@ -65,7 +65,7 @@ The House Visitor Portal is designed for a residential house with three floors. 
 - CSRF protection for supported forms.
 - Image upload validation and file renaming.
 - PHP execution blocked inside the uploads directory.
-- Separate visitor and administrator sessions.
+Separate visitor and administrator access areas with role-based access checks.
 
 ## 👥 System Users
 
